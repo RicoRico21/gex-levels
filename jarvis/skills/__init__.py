@@ -4,7 +4,7 @@ Adding a capability to Jarvis is: write a module here that exposes a ``TOOLS``
 list of ``@beta_tool`` functions, then import it below. Nothing else changes.
 """
 
-from . import calendar, content, email, notes, schedule, trading
+from . import calendar, content, email, gex, notes, schedule, trading
 
 # Anthropic-hosted search. Runs on Anthropic's servers, so there is no function
 # to implement - it just needs declaring.
@@ -17,5 +17,6 @@ TOOLS = [
     *content.TOOLS,
     *email.TOOLS,
     *trading.TOOLS,
+    *gex.TOOLS,
     WEB_SEARCH,
 ]
