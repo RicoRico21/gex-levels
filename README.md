@@ -133,3 +133,10 @@ vault/             memory: plain markdown, yours to edit
 outbox/            drafts awaiting your approval
 deploy/            systemd units + VPS guide
 ```
+
+## Strategies
+
+`strategies/` holds rule-based trading strategies with their own backtests,
+separate from Jarvis. Start with
+[the decorrelated five-system futures portfolio](strategies/portafolio_descorrelacionado.md)
+(`python -m strategies.backtest`).
